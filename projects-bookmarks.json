@@ -1,0 +1,630 @@
+{
+  "01 Hubs & Index": [
+    {
+      "name": "Bookmark-favorites",
+      "title": "[antigravity-all-projects-bookmarks.html | Python/PS1] Bookmark-favorites",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/Bookmark-favorites/antigravity-all-projects-bookmarks.html",
+      "has_html": true,
+      "category": "01 Hubs & Index"
+    },
+    {
+      "name": "Choogle",
+      "title": "[index.html | PS1] Choogle",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/Choogle/index.html",
+      "has_html": true,
+      "category": "01 Hubs & Index"
+    },
+    {
+      "name": "chrome tab and bar",
+      "title": "[index.html | PS1] chrome tab and bar",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/chrome%20tab%20and%20bar/index.html",
+      "has_html": true,
+      "category": "01 Hubs & Index"
+    },
+    {
+      "name": "Github Portfolio",
+      "title": "[index.html] Github Portfolio",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/Github%20Portfolio/index.html",
+      "has_html": true,
+      "category": "01 Hubs & Index"
+    },
+    {
+      "name": "index folder",
+      "title": "[index.html] index folder",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/index%20folder/index.html",
+      "has_html": true,
+      "category": "01 Hubs & Index"
+    },
+    {
+      "name": "onestop",
+      "title": "[index.html | PS1] onestop",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/onestop/index.html",
+      "has_html": true,
+      "category": "01 Hubs & Index"
+    },
+    {
+      "name": "portfolio",
+      "title": "[index.html] portfolio",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/portfolio/index.html",
+      "has_html": true,
+      "category": "01 Hubs & Index"
+    }
+  ],
+  "02 AI & Agents": [
+    {
+      "name": "agent 365",
+      "title": "[index.html | Python/PS1] agent 365",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/agent%20365/agent365/web/index.html",
+      "has_html": true,
+      "category": "02 AI & Agents"
+    },
+    {
+      "name": "ai defense",
+      "title": "[index.html | Python/PS1] ai defense",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/ai%20defense/index.html",
+      "has_html": true,
+      "category": "02 AI & Agents"
+    },
+    {
+      "name": "ai models tools from threads",
+      "title": "[index.html] ai models tools from threads",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/ai%20models%20tools%20from%20threads/index.html",
+      "has_html": true,
+      "category": "02 AI & Agents"
+    },
+    {
+      "name": "ai slop",
+      "title": "[PS1 | Folder] ai slop",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/ai%20slop/",
+      "has_html": false,
+      "category": "02 AI & Agents"
+    },
+    {
+      "name": "bot finder",
+      "title": "[index.html | Python] bot finder",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/bot%20finder/dashboard/index.html",
+      "has_html": true,
+      "category": "02 AI & Agents"
+    },
+    {
+      "name": "How to train your AI",
+      "title": "[Python/PS1 | Folder] How to train your AI",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/How%20to%20train%20your%20AI/",
+      "has_html": false,
+      "category": "02 AI & Agents"
+    },
+    {
+      "name": "is this AI",
+      "title": "[index.html | Python/PS1] is this AI",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/is%20this%20AI/is%20this%20ai%20mobile/index.html",
+      "has_html": true,
+      "category": "02 AI & Agents"
+    },
+    {
+      "name": "MCP",
+      "title": "[Folder] MCP",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/MCP/",
+      "has_html": false,
+      "category": "02 AI & Agents"
+    },
+    {
+      "name": "Neon- orchestrator",
+      "title": "[Folder] Neon- orchestrator",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/Neon-%20orchestrator/",
+      "has_html": false,
+      "category": "02 AI & Agents"
+    },
+    {
+      "name": "ollama",
+      "title": "[index.html | Python/PS1] ollama",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/ollama/index.html",
+      "has_html": true,
+      "category": "02 AI & Agents"
+    },
+    {
+      "name": "personal assistant",
+      "title": "[index.html | Python/PS1] personal assistant",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/personal%20assistant/ui/index.html",
+      "has_html": true,
+      "category": "02 AI & Agents"
+    },
+    {
+      "name": "using ai agents for profit",
+      "title": "[index.html | Python] using ai agents for profit",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/using%20ai%20agents%20for%20profit/static/index.html",
+      "has_html": true,
+      "category": "02 AI & Agents"
+    }
+  ],
+  "03 Cybersecurity & IT": [
+    {
+      "name": "aws",
+      "title": "[index.html | Python/PS1] aws",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/aws/index.html",
+      "has_html": true,
+      "category": "03 Cybersecurity & IT"
+    },
+    {
+      "name": "baselines",
+      "title": "[index.html | Python/PS1] baselines",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/baselines/index.html",
+      "has_html": true,
+      "category": "03 Cybersecurity & IT"
+    },
+    {
+      "name": "Cert Training Guide",
+      "title": "[index.html | PS1] Cert Training Guide",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/Cert%20Training%20Guide/index.html",
+      "has_html": true,
+      "category": "03 Cybersecurity & IT"
+    },
+    {
+      "name": "comptia exam simulator",
+      "title": "[index.html] comptia exam simulator",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/comptia%20exam%20simulator/index.html",
+      "has_html": true,
+      "category": "03 Cybersecurity & IT"
+    },
+    {
+      "name": "docker",
+      "title": "[PS1 | Folder] docker",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/docker/",
+      "has_html": false,
+      "category": "03 Cybersecurity & IT"
+    },
+    {
+      "name": "MY Security",
+      "title": "[index.html | PS1] MY Security",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/MY%20Security/wwwroot/index.html",
+      "has_html": true,
+      "category": "03 Cybersecurity & IT"
+    },
+    {
+      "name": "openshift",
+      "title": "[Folder] openshift",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/openshift/",
+      "has_html": false,
+      "category": "03 Cybersecurity & IT"
+    },
+    {
+      "name": "reverse engineer applications",
+      "title": "[Folder] reverse engineer applications",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/reverse%20engineer%20applications/",
+      "has_html": false,
+      "category": "03 Cybersecurity & IT"
+    },
+    {
+      "name": "RHCSA Exam200",
+      "title": "[RHCSA_Terminal_Practice.html] RHCSA Exam200",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/RHCSA%20Exam200/RHCSA_Terminal_Practice.html",
+      "has_html": true,
+      "category": "03 Cybersecurity & IT"
+    },
+    {
+      "name": "sandbox",
+      "title": "[index.html | Python/PS1] sandbox",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/sandbox/index.html",
+      "has_html": true,
+      "category": "03 Cybersecurity & IT"
+    },
+    {
+      "name": "Scripting",
+      "title": "[index.html | PS1] Scripting",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/Scripting/webpage/index.html",
+      "has_html": true,
+      "category": "03 Cybersecurity & IT"
+    },
+    {
+      "name": "spam block",
+      "title": "[Python | Folder] spam block",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/spam%20block/",
+      "has_html": false,
+      "category": "03 Cybersecurity & IT"
+    },
+    {
+      "name": "vulnerability management",
+      "title": "[Folder] vulnerability management",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/vulnerability%20management/",
+      "has_html": false,
+      "category": "03 Cybersecurity & IT"
+    },
+    {
+      "name": "windows event viewer",
+      "title": "[PS1 | Folder] windows event viewer",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/windows%20event%20viewer/",
+      "has_html": false,
+      "category": "03 Cybersecurity & IT"
+    }
+  ],
+  "04 Games & 3D": [
+    {
+      "name": "3d images",
+      "title": "[index.html] 3d images",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/3d%20images/index.html",
+      "has_html": true,
+      "category": "04 Games & 3D"
+    },
+    {
+      "name": "anime",
+      "title": "[index.html | Python/PS1] anime",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/anime/index.html",
+      "has_html": true,
+      "category": "04 Games & 3D"
+    },
+    {
+      "name": "backgrounds for gaming,apps",
+      "title": "[index.html] backgrounds for gaming,apps",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/backgrounds%20for%20gaming%2Capps/index.html",
+      "has_html": true,
+      "category": "04 Games & 3D"
+    },
+    {
+      "name": "chancenvaders",
+      "title": "[index.html | Node/PS1] chancenvaders",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/chancenvaders/index.html",
+      "has_html": true,
+      "category": "04 Games & 3D"
+    },
+    {
+      "name": "chess",
+      "title": "[index.html] chess",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/chess/index.html",
+      "has_html": true,
+      "category": "04 Games & 3D"
+    },
+    {
+      "name": "emulator and rom hunter",
+      "title": "[Folder] emulator and rom hunter",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/emulator%20and%20rom%20hunter/",
+      "has_html": false,
+      "category": "04 Games & 3D"
+    },
+    {
+      "name": "Game Library",
+      "title": "[index.html | Python] Game Library",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/Game%20Library/index.html",
+      "has_html": true,
+      "category": "04 Games & 3D"
+    },
+    {
+      "name": "game mods",
+      "title": "[rom_studio_3d.html | PS1] game mods",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/game%20mods/rom_studio_3d.html",
+      "has_html": true,
+      "category": "04 Games & 3D"
+    },
+    {
+      "name": "game review",
+      "title": "[Folder] game review",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/game%20review/",
+      "has_html": false,
+      "category": "04 Games & 3D"
+    },
+    {
+      "name": "game studio",
+      "title": "[index.html | Python/PS1] game studio",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/game%20studio/index.html",
+      "has_html": true,
+      "category": "04 Games & 3D"
+    },
+    {
+      "name": "Highschool basketball",
+      "title": "[Folder] Highschool basketball",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/Highschool%20basketball/",
+      "has_html": false,
+      "category": "04 Games & 3D"
+    },
+    {
+      "name": "improve gaming pc performance",
+      "title": "[PS1 | Folder] improve gaming pc performance",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/improve%20gaming%20pc%20performance/",
+      "has_html": false,
+      "category": "04 Games & 3D"
+    },
+    {
+      "name": "mobile game",
+      "title": "[Node/PS1 | Folder] mobile game",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/mobile%20game/",
+      "has_html": false,
+      "category": "04 Games & 3D"
+    },
+    {
+      "name": "monopoly",
+      "title": "[index.html | Python] monopoly",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/monopoly/index.html",
+      "has_html": true,
+      "category": "04 Games & 3D"
+    },
+    {
+      "name": "Motion",
+      "title": "[Folder] Motion",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/Motion/",
+      "has_html": false,
+      "category": "04 Games & 3D"
+    },
+    {
+      "name": "Record my Gameplay",
+      "title": "[Python | Folder] Record my Gameplay",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/Record%20my%20Gameplay/",
+      "has_html": false,
+      "category": "04 Games & 3D"
+    },
+    {
+      "name": "Scary Water Slides",
+      "title": "[index.html] Scary Water Slides",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/Scary%20Water%20Slides/simulator/index.html",
+      "has_html": true,
+      "category": "04 Games & 3D"
+    },
+    {
+      "name": "VR creation apps",
+      "title": "[index.html | PS1] VR creation apps",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/VR%20creation%20apps/index.html",
+      "has_html": true,
+      "category": "04 Games & 3D"
+    },
+    {
+      "name": "youtube shorts edit for gaming",
+      "title": "[PS1 | Folder] youtube shorts edit for gaming",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/youtube%20shorts%20edit%20for%20gaming/",
+      "has_html": false,
+      "category": "04 Games & 3D"
+    }
+  ],
+  "05 Finance & Productivity": [
+    {
+      "name": "automate my day",
+      "title": "[PS1 | Folder] automate my day",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/automate%20my%20day/",
+      "has_html": false,
+      "category": "05 Finance & Productivity"
+    },
+    {
+      "name": "deal Finder",
+      "title": "[Folder] deal Finder",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/deal%20Finder/",
+      "has_html": false,
+      "category": "05 Finance & Productivity"
+    },
+    {
+      "name": "email organizer",
+      "title": "[Python/PS1 | Folder] email organizer",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/email%20organizer/",
+      "has_html": false,
+      "category": "05 Finance & Productivity"
+    },
+    {
+      "name": "google drive organizer",
+      "title": "[index.html | PS1] google drive organizer",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/google%20drive%20organizer/public/index.html",
+      "has_html": true,
+      "category": "05 Finance & Productivity"
+    },
+    {
+      "name": "increase my bing score",
+      "title": "[PS1 | Folder] increase my bing score",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/increase%20my%20bing%20score/",
+      "has_html": false,
+      "category": "05 Finance & Productivity"
+    },
+    {
+      "name": "note taker",
+      "title": "[Folder] note taker",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/note%20taker/",
+      "has_html": false,
+      "category": "05 Finance & Productivity"
+    },
+    {
+      "name": "onedrive cleanup",
+      "title": "[PS1 | Folder] onedrive cleanup",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/onedrive%20cleanup/",
+      "has_html": false,
+      "category": "05 Finance & Productivity"
+    },
+    {
+      "name": "personal training",
+      "title": "[Folder] personal training",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/personal%20training/",
+      "has_html": false,
+      "category": "05 Finance & Productivity"
+    },
+    {
+      "name": "REA",
+      "title": "[Folder] REA",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/REA/",
+      "has_html": false,
+      "category": "05 Finance & Productivity"
+    },
+    {
+      "name": "resume",
+      "title": "[Chase_Hamilton_Resume.html] resume",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/resume/Chase_Hamilton_Resume.html",
+      "has_html": true,
+      "category": "05 Finance & Productivity"
+    },
+    {
+      "name": "scheduled task",
+      "title": "[Folder] scheduled task",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/scheduled%20task/",
+      "has_html": false,
+      "category": "05 Finance & Productivity"
+    },
+    {
+      "name": "stock Bot traders",
+      "title": "[index.html | Python] stock Bot traders",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/stock%20Bot%20traders/gui/templates/index.html",
+      "has_html": true,
+      "category": "05 Finance & Productivity"
+    },
+    {
+      "name": "stock watch",
+      "title": "[Python | Folder] stock watch",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/stock%20watch/",
+      "has_html": false,
+      "category": "05 Finance & Productivity"
+    },
+    {
+      "name": "synergize and pay",
+      "title": "[index.html] synergize and pay",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/synergize%20and%20pay/index.html",
+      "has_html": true,
+      "category": "05 Finance & Productivity"
+    },
+    {
+      "name": "Track Home Value",
+      "title": "[dashboard.html | Python] Track Home Value",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/Track%20Home%20Value/dashboard.html",
+      "has_html": true,
+      "category": "05 Finance & Productivity"
+    }
+  ],
+  "06 Web, Media & Other": [
+    {
+      "name": "1st grade learning",
+      "title": "[index.html] 1st grade learning",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/1st%20grade%20learning/index.html",
+      "has_html": true,
+      "category": "06 Web, Media & Other"
+    },
+    {
+      "name": "AAC",
+      "title": "[index.html | Node] AAC",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/AAC/index.html",
+      "has_html": true,
+      "category": "06 Web, Media & Other"
+    },
+    {
+      "name": "architect",
+      "title": "[index.html] architect",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/architect/index.html",
+      "has_html": true,
+      "category": "06 Web, Media & Other"
+    },
+    {
+      "name": "deploy",
+      "title": "[index.html | PS1] deploy",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/deploy/index.html",
+      "has_html": true,
+      "category": "06 Web, Media & Other"
+    },
+    {
+      "name": "desktopscreensaver",
+      "title": "[Bioluminescent_Abyss.html] desktopscreensaver",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/desktopscreensaver/Bioluminescent_Abyss.html",
+      "has_html": true,
+      "category": "06 Web, Media & Other"
+    },
+    {
+      "name": "geminipc",
+      "title": "[Folder] geminipc",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/geminipc/",
+      "has_html": false,
+      "category": "06 Web, Media & Other"
+    },
+    {
+      "name": "Images",
+      "title": "[Folder] Images",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/Images/",
+      "has_html": false,
+      "category": "06 Web, Media & Other"
+    },
+    {
+      "name": "inspect my pc for improvements",
+      "title": "[PS1 | Folder] inspect my pc for improvements",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/inspect%20my%20pc%20for%20improvements/",
+      "has_html": false,
+      "category": "06 Web, Media & Other"
+    },
+    {
+      "name": "My Custom Gui",
+      "title": "[index.html] My Custom Gui",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/My%20Custom%20Gui/index.html",
+      "has_html": true,
+      "category": "06 Web, Media & Other"
+    },
+    {
+      "name": "My Planetarium",
+      "title": "[index.html] My Planetarium",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/My%20Planetarium/index.html",
+      "has_html": true,
+      "category": "06 Web, Media & Other"
+    },
+    {
+      "name": "My Social Media",
+      "title": "[index.html | PS1] My Social Media",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/My%20Social%20Media/index.html",
+      "has_html": true,
+      "category": "06 Web, Media & Other"
+    },
+    {
+      "name": "New folder (3)",
+      "title": "[Folder] New folder (3)",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/New%20folder%20%283%29/",
+      "has_html": false,
+      "category": "06 Web, Media & Other"
+    },
+    {
+      "name": "New folder (4)",
+      "title": "[Folder] New folder (4)",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/New%20folder%20%284%29/",
+      "has_html": false,
+      "category": "06 Web, Media & Other"
+    },
+    {
+      "name": "opensource",
+      "title": "[Folder] opensource",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/opensource/",
+      "has_html": false,
+      "category": "06 Web, Media & Other"
+    },
+    {
+      "name": "Plugins",
+      "title": "[Folder] Plugins",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/Plugins/",
+      "has_html": false,
+      "category": "06 Web, Media & Other"
+    },
+    {
+      "name": "Popular Github Projects",
+      "title": "[index.html | Node/PS1] Popular Github Projects",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/Popular%20Github%20Projects/public/index.html",
+      "has_html": true,
+      "category": "06 Web, Media & Other"
+    },
+    {
+      "name": "project refinement",
+      "title": "[Folder] project refinement",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/project%20refinement/",
+      "has_html": false,
+      "category": "06 Web, Media & Other"
+    },
+    {
+      "name": "screen reader",
+      "title": "[Python/PS1 | Folder] screen reader",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/screen%20reader/",
+      "has_html": false,
+      "category": "06 Web, Media & Other"
+    },
+    {
+      "name": "track most wanted",
+      "title": "[dashboard.html | Python] track most wanted",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/track%20most%20wanted/dashboard.html",
+      "has_html": true,
+      "category": "06 Web, Media & Other"
+    },
+    {
+      "name": "youtube channels",
+      "title": "[index.html | Python/PS1] youtube channels",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/youtube%20channels/index.html",
+      "has_html": true,
+      "category": "06 Web, Media & Other"
+    },
+    {
+      "name": "zfold6 features",
+      "title": "[Folder] zfold6 features",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/zfold6%20features/",
+      "has_html": false,
+      "category": "06 Web, Media & Other"
+    }
+  ]
+}
