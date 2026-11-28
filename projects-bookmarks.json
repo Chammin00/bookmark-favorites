@@ -515,6 +515,13 @@
       "category": "06 Web, Media & Other"
     },
     {
+      "name": "foldnav",
+      "title": "[Folder] foldnav",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/foldnav/",
+      "has_html": false,
+      "category": "06 Web, Media & Other"
+    },
+    {
       "name": "foldscape",
       "title": "[index.html] foldscape",
       "url": "file:///g:/My%20Drive/Antigravity/Projects/foldscape/studio/index.html",
@@ -540,6 +547,13 @@
       "title": "[index.html] Google Flow-music",
       "url": "file:///g:/My%20Drive/Antigravity/Projects/Google%20Flow-music/dashboard/index.html",
       "has_html": true,
+      "category": "06 Web, Media & Other"
+    },
+    {
+      "name": "Human Motion inputs",
+      "title": "[Python | Folder] Human Motion inputs",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/Human%20Motion%20inputs/",
+      "has_html": false,
       "category": "06 Web, Media & Other"
     },
     {
