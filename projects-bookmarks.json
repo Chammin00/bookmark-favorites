@@ -501,6 +501,13 @@
       "category": "06 Web, Media & Other"
     },
     {
+      "name": "command helper",
+      "title": "[index.html | PS1] command helper",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/command%20helper/index.html",
+      "has_html": true,
+      "category": "06 Web, Media & Other"
+    },
+    {
       "name": "deploy",
       "title": "[index.html | PS1] deploy",
       "url": "file:///g:/My%20Drive/Antigravity/Projects/deploy/index.html",
@@ -512,6 +519,13 @@
       "title": "[Bioluminescent_Abyss.html] desktopscreensaver",
       "url": "file:///g:/My%20Drive/Antigravity/Projects/desktopscreensaver/Bioluminescent_Abyss.html",
       "has_html": true,
+      "category": "06 Web, Media & Other"
+    },
+    {
+      "name": "folddeck",
+      "title": "[Folder] folddeck",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/folddeck/",
+      "has_html": false,
       "category": "06 Web, Media & Other"
     },
     {
@@ -547,6 +561,13 @@
       "title": "[index.html] Google Flow-music",
       "url": "file:///g:/My%20Drive/Antigravity/Projects/Google%20Flow-music/dashboard/index.html",
       "has_html": true,
+      "category": "06 Web, Media & Other"
+    },
+    {
+      "name": "homes compariable",
+      "title": "[Folder] homes compariable",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/homes%20compariable/",
+      "has_html": false,
       "category": "06 Web, Media & Other"
     },
     {
