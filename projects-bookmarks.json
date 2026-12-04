@@ -501,6 +501,13 @@
       "category": "06 Web, Media & Other"
     },
     {
+      "name": "azure",
+      "title": "[Folder] azure",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/azure/",
+      "has_html": false,
+      "category": "06 Web, Media & Other"
+    },
+    {
       "name": "command helper",
       "title": "[index.html | PS1] command helper",
       "url": "file:///g:/My%20Drive/Antigravity/Projects/command%20helper/index.html",
@@ -679,6 +686,13 @@
       "name": "track most wanted",
       "title": "[dashboard.html | Python] track most wanted",
       "url": "file:///g:/My%20Drive/Antigravity/Projects/track%20most%20wanted/dashboard.html",
+      "has_html": true,
+      "category": "06 Web, Media & Other"
+    },
+    {
+      "name": "training and certs",
+      "title": "[index.html | Python/PS1] training and certs",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/training%20and%20certs/index.html",
       "has_html": true,
       "category": "06 Web, Media & Other"
     },
