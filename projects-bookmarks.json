@@ -530,9 +530,9 @@
     },
     {
       "name": "DLm AI Agent",
-      "title": "[Folder] DLm AI Agent",
-      "url": "file:///g:/My%20Drive/Antigravity/Projects/DLm%20AI%20Agent/",
-      "has_html": false,
+      "title": "[index.html | PS1] DLm AI Agent",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/DLm%20AI%20Agent/web/index.html",
+      "has_html": true,
       "category": "06 Web, Media & Other"
     },
     {
@@ -641,6 +641,13 @@
       "category": "06 Web, Media & Other"
     },
     {
+      "name": "New desktop GUI",
+      "title": "[index.html | PS1] New desktop GUI",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/New%20desktop%20GUI/ui/index.html",
+      "has_html": true,
+      "category": "06 Web, Media & Other"
+    },
+    {
       "name": "New folder (3)",
       "title": "[Folder] New folder (3)",
       "url": "file:///g:/My%20Drive/Antigravity/Projects/New%20folder%20%283%29/",
@@ -683,6 +690,20 @@
       "category": "06 Web, Media & Other"
     },
     {
+      "name": "RAM Performance",
+      "title": "[PS1 | Folder] RAM Performance",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/RAM%20Performance/",
+      "has_html": false,
+      "category": "06 Web, Media & Other"
+    },
+    {
+      "name": "rhcsa-rhel10-3d-studio",
+      "title": "[index.html | PS1] rhcsa-rhel10-3d-studio",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/rhcsa-rhel10-3d-studio/index.html",
+      "has_html": true,
+      "category": "06 Web, Media & Other"
+    },
+    {
       "name": "screen reader",
       "title": "[Python/PS1 | Folder] screen reader",
       "url": "file:///g:/My%20Drive/Antigravity/Projects/screen%20reader/",
@@ -701,6 +722,13 @@
       "title": "[index.html | Python/PS1] training and certs",
       "url": "file:///g:/My%20Drive/Antigravity/Projects/training%20and%20certs/index.html",
       "has_html": true,
+      "category": "06 Web, Media & Other"
+    },
+    {
+      "name": "xbox dev mode",
+      "title": "[PS1 | Folder] xbox dev mode",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/xbox%20dev%20mode/",
+      "has_html": false,
       "category": "06 Web, Media & Other"
     },
     {
