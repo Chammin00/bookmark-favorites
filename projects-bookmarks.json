@@ -195,7 +195,7 @@
     },
     {
       "name": "RHCSA Exam200",
-      "title": "[RHCSA_Terminal_Practice.html] RHCSA Exam200",
+      "title": "[RHCSA_Terminal_Practice.html | Python] RHCSA Exam200",
       "url": "file:///g:/My%20Drive/Antigravity/Projects/RHCSA%20Exam200/RHCSA_Terminal_Practice.html",
       "has_html": true,
       "category": "03 Cybersecurity & IT"
@@ -437,7 +437,7 @@
     },
     {
       "name": "resume",
-      "title": "[Chase_Hamilton_Resume.html] resume",
+      "title": "[Chase_Hamilton_Resume.html | Python] resume",
       "url": "file:///g:/My%20Drive/Antigravity/Projects/resume/Chase_Hamilton_Resume.html",
       "has_html": true,
       "category": "05 Finance & Productivity"
@@ -530,7 +530,7 @@
     },
     {
       "name": "DLm AI Agent",
-      "title": "[index.html | PS1] DLm AI Agent",
+      "title": "[index.html | Python/PS1] DLm AI Agent",
       "url": "file:///g:/My%20Drive/Antigravity/Projects/DLm%20AI%20Agent/web/index.html",
       "has_html": true,
       "category": "06 Web, Media & Other"
