@@ -487,6 +487,13 @@
       "category": "06 Web, Media & Other"
     },
     {
+      "name": "3rdparty coding tools",
+      "title": "[Folder] 3rdparty coding tools",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/3rdparty%20coding%20tools/",
+      "has_html": false,
+      "category": "06 Web, Media & Other"
+    },
+    {
       "name": "AAC",
       "title": "[index.html | Node] AAC",
       "url": "file:///g:/My%20Drive/Antigravity/Projects/AAC/index.html",
@@ -606,6 +613,13 @@
       "category": "06 Web, Media & Other"
     },
     {
+      "name": "Learning Studio",
+      "title": "[index.html | PS1] Learning Studio",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/Learning%20Studio/index.html",
+      "has_html": true,
+      "category": "06 Web, Media & Other"
+    },
+    {
       "name": "Maps and Wikepedia",
       "title": "[Folder] Maps and Wikepedia",
       "url": "file:///g:/My%20Drive/Antigravity/Projects/Maps%20and%20Wikepedia/",
@@ -643,8 +657,15 @@
     {
       "name": "New desktop GUI",
       "title": "[index.html | PS1] New desktop GUI",
-      "url": "file:///g:/My%20Drive/Antigravity/Projects/New%20desktop%20GUI/ui/index.html",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/New%20desktop%20GUI/ios26-os/web/index.html",
       "has_html": true,
+      "category": "06 Web, Media & Other"
+    },
+    {
+      "name": "New folder",
+      "title": "[Folder] New folder",
+      "url": "file:///g:/My%20Drive/Antigravity/Projects/New%20folder/",
+      "has_html": false,
       "category": "06 Web, Media & Other"
     },
     {
